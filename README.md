@@ -2,7 +2,7 @@
 
 **A small tool-using LLM agent you can measure.** It answers questions about a (fictional) outdoor-gear shop by calling three tools, and every run is graded, traced and costed.
 
-[Open the run explorer](https://stepwise-run-explorer.chandru-co-4628.chatgpt.site) or serve it locally with `python -m http.server 8001 --directory demo`.
+[Open the run explorer](https://chandrumunisamy.github.io/stepwise/) or serve it locally with `python -m http.server 8001 --directory demo`.
 
 - **Agent loop** with JSON actions, validated in code (Pydantic), optional **constrained decoding** (JSON schema → grammar), **repair** (validation errors sent back to the model) and a **loop guard**
 - **Tools**: safe calculator (AST, no `eval`), **read-only** SQL over SQLite, policy-document search
