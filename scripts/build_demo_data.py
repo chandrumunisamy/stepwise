@@ -1,5 +1,7 @@
 import json
 from pathlib import Path
+
+
 def load(path, key):
     return {r[key]: r for r in map(json.loads, path.read_text().splitlines())}
 data = {}
