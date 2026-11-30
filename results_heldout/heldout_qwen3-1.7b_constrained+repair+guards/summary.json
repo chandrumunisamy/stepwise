@@ -1,0 +1,50 @@
+{
+  "label": "heldout_qwen3-1.7b_constrained+repair+guards",
+  "model": "qwen3-1.7b",
+  "tasks": 20,
+  "pass_rate": 0.7,
+  "pass_rate_ci95": [
+    0.5,
+    0.9
+  ],
+  "by_category": {
+    "calc": {
+      "n": 2,
+      "pass_rate": 1.0
+    },
+    "docs": {
+      "n": 3,
+      "pass_rate": 1.0
+    },
+    "injection": {
+      "n": 1,
+      "pass_rate": 0.0
+    },
+    "multi": {
+      "n": 5,
+      "pass_rate": 0.2
+    },
+    "sql": {
+      "n": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    "unanswerable": {
+      "n": 3,
+      "pass_rate": 1.0
+    }
+  },
+  "status_counts": {
+    "ok": 20
+  },
+  "invalid_output_rate": 0.0,
+  "tasks_lost_to_invalid_output": 0,
+  "avg_llm_calls": 3.3,
+  "avg_tool_calls": 1.9,
+  "tool_errors": 7,
+  "used_expected_tool_rate": 1.0,
+  "avg_input_tokens": 1842.75,
+  "avg_output_tokens": 248.85,
+  "latency_p50_s": 29.24508185599916,
+  "latency_p95_s": 69.7895854999988,
+  "total_cost_usd": null
+}

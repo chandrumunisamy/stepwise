@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+ruff>=0.5
+llama-cpp-python[server]==0.3.16  # local model server used for the measured evals

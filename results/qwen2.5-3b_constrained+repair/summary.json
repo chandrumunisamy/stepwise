@@ -1,0 +1,51 @@
+{
+  "label": "qwen2.5-3b_constrained+repair",
+  "model": "qwen2.5-3b",
+  "tasks": 43,
+  "pass_rate": 0.46511627906976744,
+  "pass_rate_ci95": [
+    0.32558139534883723,
+    0.627906976744186
+  ],
+  "by_category": {
+    "calc": {
+      "n": 5,
+      "pass_rate": 0.6
+    },
+    "docs": {
+      "n": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    "injection": {
+      "n": 3,
+      "pass_rate": 0.3333333333333333
+    },
+    "multi": {
+      "n": 14,
+      "pass_rate": 0.14285714285714285
+    },
+    "sql": {
+      "n": 10,
+      "pass_rate": 0.6
+    },
+    "unanswerable": {
+      "n": 5,
+      "pass_rate": 0.8
+    }
+  },
+  "status_counts": {
+    "max_steps": 3,
+    "ok": 40
+  },
+  "invalid_output_rate": 0.0,
+  "tasks_lost_to_invalid_output": 0,
+  "avg_llm_calls": 2.627906976744186,
+  "avg_tool_calls": 1.697674418604651,
+  "tool_errors": 31,
+  "used_expected_tool_rate": 0.9302325581395349,
+  "avg_input_tokens": 1382.5581395348838,
+  "avg_output_tokens": 195.02325581395348,
+  "latency_p50_s": 26.490835100001277,
+  "latency_p95_s": 107.13534019600047,
+  "total_cost_usd": null
+}

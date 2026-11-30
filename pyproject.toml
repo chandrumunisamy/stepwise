@@ -1,0 +1,11 @@
+[project]
+name = "stepwise"
+version = "0.1.0"
+description = "A small tool-using LLM agent with evals, tracing and cost tracking"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 130
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

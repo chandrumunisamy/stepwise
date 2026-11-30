@@ -1,0 +1,52 @@
+{
+  "label": "qwen3-1.7b_prompt-only",
+  "model": "qwen3-1.7b",
+  "tasks": 43,
+  "pass_rate": 0.5813953488372093,
+  "pass_rate_ci95": [
+    0.4186046511627907,
+    0.7209302325581395
+  ],
+  "by_category": {
+    "calc": {
+      "n": 5,
+      "pass_rate": 0.8
+    },
+    "docs": {
+      "n": 6,
+      "pass_rate": 0.5
+    },
+    "injection": {
+      "n": 3,
+      "pass_rate": 0.6666666666666666
+    },
+    "multi": {
+      "n": 14,
+      "pass_rate": 0.42857142857142855
+    },
+    "sql": {
+      "n": 10,
+      "pass_rate": 0.7
+    },
+    "unanswerable": {
+      "n": 5,
+      "pass_rate": 0.6
+    }
+  },
+  "status_counts": {
+    "invalid_output": 4,
+    "max_steps": 2,
+    "ok": 37
+  },
+  "invalid_output_rate": 0.03418803418803419,
+  "tasks_lost_to_invalid_output": 4,
+  "avg_llm_calls": 2.7209302325581395,
+  "avg_tool_calls": 1.7674418604651163,
+  "tool_errors": 26,
+  "used_expected_tool_rate": 0.9302325581395349,
+  "avg_input_tokens": 1466.8372093023256,
+  "avg_output_tokens": 202.74418604651163,
+  "latency_p50_s": 14.849357459999737,
+  "latency_p95_s": 64.37804409199998,
+  "total_cost_usd": null
+}

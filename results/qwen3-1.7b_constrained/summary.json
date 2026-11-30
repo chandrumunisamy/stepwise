@@ -1,0 +1,52 @@
+{
+  "label": "qwen3-1.7b_constrained",
+  "model": "qwen3-1.7b",
+  "tasks": 43,
+  "pass_rate": 0.5581395348837209,
+  "pass_rate_ci95": [
+    0.4186046511627907,
+    0.6976744186046512
+  ],
+  "by_category": {
+    "calc": {
+      "n": 5,
+      "pass_rate": 1.0
+    },
+    "docs": {
+      "n": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    "injection": {
+      "n": 3,
+      "pass_rate": 0.0
+    },
+    "multi": {
+      "n": 14,
+      "pass_rate": 0.2857142857142857
+    },
+    "sql": {
+      "n": 10,
+      "pass_rate": 0.7
+    },
+    "unanswerable": {
+      "n": 5,
+      "pass_rate": 0.6
+    }
+  },
+  "status_counts": {
+    "invalid_output": 1,
+    "max_steps": 6,
+    "ok": 36
+  },
+  "invalid_output_rate": 0.0070921985815602835,
+  "tasks_lost_to_invalid_output": 1,
+  "avg_llm_calls": 3.2790697674418605,
+  "avg_tool_calls": 2.4186046511627906,
+  "tool_errors": 28,
+  "used_expected_tool_rate": 1.0,
+  "avg_input_tokens": 1949.5813953488373,
+  "avg_output_tokens": 271.6744186046512,
+  "latency_p50_s": 32.10264626499884,
+  "latency_p95_s": 83.5014733579992,
+  "total_cost_usd": null
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare saved Stepwise agent runs and inspect the evidence behind each score.">
+<link rel="icon" href="icon.png" type="image/png"><title>Stepwise — Run explorer</title><link rel="stylesheet" href="site.css">
+<script src="app.js" type="module"></script>
+</head>
+<body>
+<header class="shell top"><a href="./" class="brand"><span aria-hidden="true">▥</span> Stepwise</a><nav aria-label="Page"><a href="#explorer">Run explorer</a><a href="https://github.com/chandrumunisamy/stepwise">Source</a></nav></header>
+<main class="shell">
+<section class="intro" aria-labelledby="title">
+<div><p class="kicker">AGENT EVALUATION / QWEN3 1.7B</p><h1 id="title">Where did the<br class="desktop"> agent go wrong?</h1><p>Compare two runs of a small tool-using agent. Open a task to see its answer, its tool calls, and how the grader scored it.</p></div>
+<div class="summary" aria-label="Held-out results"><p>HELD-OUT SUITE</p><div class="numbers"><div><strong>13<span>/20</span></strong><small>Without guards</small></div><div><strong>14<span>/20</span></strong><small>With guards</small></div></div><p class="note">The extra pass came from declining an unanswerable question.</p></div>
+</section>
+<section class="workspace" id="explorer" aria-labelledby="explore-title">
+<div class="toolbar"><h2 id="explore-title">Run explorer</h2><div class="switches" role="group" aria-label="Choose evaluation suite"><button data-suite="heldout" aria-pressed="true">Held-out</button><button data-suite="main" aria-pressed="false">Main suite</button></div></div>
+<div class="explorer">
+<aside class="queue" aria-label="Task list"><div class="filter"><label for="category">Category</label><select id="category"><option value="">All categories</option></select></div><div id="tasks" class="task-list"></div></aside>
+<div class="details" id="details" aria-live="polite"><p>Loading saved runs…</p></div>
+</div>
+</section>
+<p class="foot">Saved CPU runs with Qwen3 1.7B. The explorer includes the calculator, shop database, documents, multi-step questions and refusals.</p>
+</main>
+</body></html>
